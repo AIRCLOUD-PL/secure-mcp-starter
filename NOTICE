@@ -1,0 +1,5 @@
+secure-mcp-starter
+Copyright 2026 AIRCLOUD (https://aircloud.com.pl)
+
+This product is licensed under the Apache License, Version 2.0 (see LICENSE).
+It depends on the MCP Python SDK (MIT License, https://github.com/modelcontextprotocol/python-sdk).
